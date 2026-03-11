@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Bistro - Menu</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Gourmet Bistro</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Taste the Difference</h1>
+        <p>Fresh ingredients, delicious recipes, and unforgettable flavors.</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-container">
+        <h2 class="section-title">Our Menu</h2>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterMenu('all')">All</button>
+            <button class="filter-btn" onclick="filterMenu('food')">Food</button>
+            <button class="filter-btn" onclick="filterMenu('drinks')">Drinks</button>
+            <button class="filter-btn" onclick="filterMenu('dessert')">Desserts</button>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+            <!-- Items will be injected here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+<section id="contact">
+    
+</section>
+
+    <!-- Footer -->
+    <footer>
+    <p>&copy; 2026 Created by Philobateer. All rights reserved.</p>
+    <p>Contact: <a href="mailto:philobateer.dev@gmail.com">philobateer.dev@gmail.com</a> | 
+       <a href="https://www.fiverr.com/philobateer_" target="_blank">Follow me on Fiverr</a>
+    </p>
+</footer>
+
+    <!-- Link to the JavaScript file -->
+    <script src="App.js"></script>
+</body>
+</html>
